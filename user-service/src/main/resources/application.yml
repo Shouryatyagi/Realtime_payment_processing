@@ -61,14 +61,18 @@ auth:
 # EUREKA CLIENT
 # ============================================
 eureka:
-  instance:
-    prefer-ip-address: true
-    instance-id: ${spring.application.name}:${random.value}
   client:
-    service-url:
-      defaultZone: http://${EUREKA_USER}:${EUREKA_PASSWORD}@${EUREKA_HOST:localhost}:${EUREKA_PORT:8761}/eureka/
-    fetch-registry: true
-    register-with-eureka: true
+    enabled: false
+    fetch-registry: false
+    register-with-eureka: false
+#  instance:
+#    prefer-ip-address: true
+#    instance-id: ${spring.application.name}:${random.value}
+#  client:
+#    service-url:
+#      defaultZone: http://${EUREKA_USER}:${EUREKA_PASSWORD}@${EUREKA_HOST:localhost}:${EUREKA_PORT:8761}/eureka/
+#    fetch-registry: true
+#    register-with-eureka: true
 
 # ============================================
 # ACTUATOR
